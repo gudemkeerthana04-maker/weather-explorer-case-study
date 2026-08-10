@@ -1,0 +1,12 @@
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+*.pyc
+
+frontend/node_modules/
+
+.env
+.env.*
+
+weather-explorer-submission/
+weather-explorer-submission.zip
